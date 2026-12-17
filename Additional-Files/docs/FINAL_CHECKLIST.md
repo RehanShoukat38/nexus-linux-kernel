@@ -1,0 +1,13 @@
+# Submission checklist
+- [ ] Instructor approved exact upstream baseline.
+- [ ] Both roll numbers in boot banner.
+- [ ] Custom kernel actually running; all modules tested.
+- [ ] Patch reviewed against pristine source; include any additional edited paths.
+- [ ] Actual .config, bzImage and three .ko files.
+- [ ] Four test sources and recorded output.
+- [ ] Actual screenshots in report and screenshots directory.
+- [ ] Report reviewed by both members; disclose AI-generated code and assistance accurately.
+- [ ] BUILDLOG.md records real commands, errors and fixes.
+- [ ] Separate genuine member commits merged into main; private repository shared with instructor.
+- [ ] Demo recording no longer than three minutes.
+- [ ] VM snapshot and build tree retained.

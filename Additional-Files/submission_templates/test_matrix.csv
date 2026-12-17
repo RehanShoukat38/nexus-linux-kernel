@@ -1,0 +1,13 @@
+Module,Test,Expected,Actual,Status,Evidence
+1,Kernel release,Suffix -G5-ZENOVIX,,Pending,
+1,Boot banner,Group 5 and both rolls,,Pending,
+1,zen_process,PID TGID nice and name,,Pending,
+1,zen_group,5 100 64 2048,,Pending,
+2,RR quantum,100 ms,,Pending,
+2,Process listing,PID name nice policy switches,,Pending,
+2,CPU shares,Measured normal and RR shares,,Pending,
+3,Memory proc,Total and free RAM and selected PID statistics,,Pending,
+3,Threshold warning,Warning for RSS above 64 MiB on inspection,,Pending,
+4,Device,Character device /dev/group5,,Pending,
+4,Concurrent writes,Two writers and byte count,,Pending,
+4,ioctl,Clear and count,,Pending,

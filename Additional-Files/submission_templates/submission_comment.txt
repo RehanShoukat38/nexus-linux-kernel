@@ -1,0 +1,5 @@
+Group 5 — ZENOVIX Linux
+Muhammad Saad (242705): Modules 1 and 3
+Rehan Shoukat (242711): Modules 2 and 4
+Repository: https://github.com/RehanShoukat38/nexus-linux-kernel
+Demo recording: [Insert accessible recording link]
